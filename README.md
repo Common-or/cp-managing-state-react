@@ -2,6 +2,9 @@
 
 A simple To-Do List application built with React and Vite. It uses React state and `localStorage` to manage tasks between sessions.
 
+- Live: https://cp-managing-state-react.vercel.app
+- Repository: https://github.com/Common-or/cp-managing-state-react
+
 ## Run locally
 
 ```bash
